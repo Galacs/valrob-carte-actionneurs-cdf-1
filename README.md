@@ -11,11 +11,13 @@
 
 ## Top preview
 
-<img width="908" height="906" alt="image" src="https://github.com/user-attachments/assets/eb2161ce-a76b-4e30-9cbc-f055c6b3c80e" />
+![Board top preview](docs/preview_top.png)
 
 ## Preview 3d render
 
-<img width="855" height="790" alt="image" src="https://github.com/user-attachments/assets/56e42a1c-b1ad-4609-a388-8e98b002c223" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
 
 ## Pictures
 
