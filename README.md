@@ -1,5 +1,7 @@
 # Carte actionneurs CDF 1
 
+*2026-02-17 - 2026-04-12*
+
 15 channels 5V 10A servo control can node
 
 ## IC List
@@ -8,6 +10,14 @@
 - LDL212 (MCU 3v3 LDO)
 - SN65HVD (CAN transceiver)
 - 2x TPS259472 (5A efuse)
+
+## Related repositories
+
+- [Valrobotik/actionneurs-fw-2026](https://github.com/Valrobotik/actionneurs-fw-2026) (firmware for this board)
+- [Galacs/valrob-carte-alim-cdf-1](https://github.com/Galacs/valrob-carte-alim-cdf-1) (related 2026 CDF board)
+- [Galacs/valrob-carte-ihm-cdf-1](https://github.com/Galacs/valrob-carte-ihm-cdf-1) (related 2026 CDF board)
+- [Galacs/valrob-carte-moteur-cdf-1](https://github.com/Galacs/valrob-carte-moteur-cdf-1) (related 2026 CDF board)
+- [Galacs/valrob-pami-cdf-1](https://github.com/Galacs/valrob-pami-cdf-1) (related 2026 CDF board)
 
 ## Top preview
 
